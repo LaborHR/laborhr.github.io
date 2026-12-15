@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detección de Necesidades de Capacitación (DNC) | Labor HR Chile</title>
+    <meta name="description" content="Detección de necesidades de capacitación (DNC) para empresas en Chile: levantamiento por área o faena que separa lo que se resuelve con formación de lo que es proceso o convivencia. Entrevistas, catálogo de necesidades, criticidad y un plan anual que se ejecuta y se mide en Vincit.">
+    <meta name="keywords" content="detección de necesidades de capacitación, DNC, DNC empresas Chile, diagnóstico de necesidades de capacitación, plan anual de capacitación, malla de formación, plan de capacitación 2027, brechas de competencias, consultoría DNC, roadmap de formación">
+    <link rel="canonical" href="https://laborhr.cl/deteccion-necesidades-capacitacion.html">
+    <meta property="og:title" content="Detección de Necesidades de Capacitación (DNC) | Labor HR">
+    <meta property="og:description" content="Una DNC que separa lo que se resuelve con formación de lo que no, y un plan anual que se ejecuta y se mide en Vincit.">
+    <meta property="og:url" content="https://laborhr.cl/deteccion-necesidades-capacitacion.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #162A3E; --navy-mid: #1E3A52; --navy-deep: #0E1C2A;
+            --accent: #162A3E; --accent-light: #1C3450; --accent-pale: #F1F3F5;
+            --white: #FFFFFF; --gray-50: #F5F6F8; --gray-100: #ECEEF1;
+            --gray-200: #D8DDE3; --gray-400: #8E99A4; --gray-500: #6B7785;
+            --gray-600: #4A5568; --gray-800: #2D3748;
+            --font-display: 'Outfit', system-ui, sans-serif; --slate-900: #0F172A;
+            --font-body: 'Outfit', system-ui, sans-serif;
+        }
+        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body { font-family: var(--font-body); color: var(--gray-800); line-height: 1.65; background: var(--white); }
+
+        .nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; background: rgba(22,42,62,0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 0 clamp(20px,4vw,48px); height: 64px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid rgba(255,255,255,0.06); }
+        .nav-logo { height: 24px; filter: brightness(0) invert(1); }
+        .nav-links { display: flex; gap: 28px; align-items: center; }
+        .nav-links a { color: rgba(255,255,255,0.65); text-decoration: none; font-size: 13px; font-weight: 500; letter-spacing: 0.3px; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--white); }
+        .nav-links .nav-cta { background: var(--white); color: var(--navy); padding: 8px 20px; border-radius: 6px; font-weight: 600; }
+        .nav-links .nav-cta:hover { background: var(--gray-200); }
+        .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+        .nav-toggle span { display: block; width: 22px; height: 2px; background: var(--white); margin: 5px 0; }
+
+        .page-hero { padding: 140px 2rem 80px; background: var(--navy); position: relative; overflow: hidden; }
+        .hero-grid { position: absolute; inset: 0; opacity: 0.05; background-image: repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(255,255,255,0.4) 39px, rgba(255,255,255,0.4) 40px), repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(255,255,255,0.4) 39px, rgba(255,255,255,0.4) 40px); }
+        .page-hero-inner { max-width: 720px; margin: 0 auto; position: relative; }
+        .breadcrumb { font-size: 0.8rem; color: rgba(255,255,255,0.4); margin-bottom: 1.5rem; font-weight: 300; }
+        .breadcrumb a { color: rgba(255,255,255,0.7); text-decoration: none; }
+        .breadcrumb a:hover { text-decoration: underline; }
+        .page-hero h1 { font-family: var(--font-display); font-size: clamp(30px, 5vw, 44px); color: var(--white); line-height: 1.15; margin-bottom: 1.2rem; font-weight: 800; }
+        .page-hero h1 em { font-style: normal; font-weight: 300; color: rgba(255,255,255,0.7); }
+        .page-hero .lead { color: rgba(255,255,255,0.6); font-size: 1.05rem; line-height: 1.8; font-weight: 300; max-width: 620px; }
+        .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 1.8rem; position: relative; }
+
+        .content { padding: 4rem 2rem; }
+        .content-inner { max-width: 720px; margin: 0 auto; }
+        .content h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--slate-900); margin: 3rem 0 1rem; font-weight: 700; line-height: 1.35; }
+        .content h2:first-child { margin-top: 0; }
+        .content p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1rem; font-weight: 300; }
+        .content strong { font-weight: 500; color: var(--gray-800); }
+
+        /* RESPUESTAS */
+        .ejes { background: var(--navy); color: var(--white); padding: 4rem 2rem; }
+        .ejes-inner { max-width: 720px; margin: 0 auto; }
+        .ejes h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--white); margin-bottom: 0.5rem; font-weight: 700; }
+        .ejes .subtitle { color: rgba(255,255,255,0.5); font-size: 0.95rem; margin-bottom: 2rem; font-weight: 300; }
+        .ejes-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1.5rem; }
+        .eje-card { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 1.8rem; text-align: center; }
+        .eje-card h4 { font-family: var(--font-display); color: var(--white); font-size: 1rem; margin-bottom: 0.5rem; font-weight: 600; }
+        .eje-card p { color: rgba(255,255,255,0.55); font-size: 0.85rem; line-height: 1.7; font-weight: 300; }
+
+        /* PROCESO */
+        .proceso { padding: 4rem 2rem; background: var(--white); }
+        .proceso-inner { max-width: 720px; margin: 0 auto; }
+        .proceso h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--slate-900); margin-bottom: 2rem; font-weight: 700; }
+        .proceso.alt { background: var(--gray-50); border-top: 1px solid var(--gray-100); }
+        .proceso .intro { color: var(--gray-500); font-size: 0.95rem; line-height: 1.8; font-weight: 300; margin: -1.2rem 0 1.5rem; }
+        .paso { display: grid; grid-template-columns: 48px 1fr; gap: 1.2rem; padding: 1.5rem 0; border-bottom: 1px solid var(--gray-100); }
+        .paso:last-child { border-bottom: none; }
+        .paso-num { width: 48px; height: 48px; border-radius: 50%; background: var(--gray-50); border: 1.5px solid var(--navy); display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; color: var(--navy); }
+        .paso h4 { font-family: var(--font-display); color: var(--navy); font-size: 1rem; margin-bottom: 0.3rem; font-weight: 600; }
+        .paso p { color: var(--gray-500); font-size: 0.9rem; line-height: 1.7; font-weight: 300; }
+        .sence { margin-top: 1.5rem; padding: 1rem 1.2rem; border-left: 2px solid var(--accent); background: var(--white); color: var(--gray-600); font-size: 0.9rem; line-height: 1.7; font-weight: 300; }
+        .sence strong { font-weight: 500; color: var(--gray-800); }
+
+        /* EJEMPLO */
+        .caso { background: var(--gray-50); border: 1px solid var(--gray-100); border-radius: 6px; padding: 1.2rem 1.4rem; margin: 1rem 0 1.5rem; color: var(--gray-600); font-size: 0.92rem; line-height: 1.75; font-weight: 300; }
+        .caso strong { font-weight: 500; color: var(--gray-800); }
+        .tabla-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; border: 1px solid var(--gray-100); border-radius: 6px; margin: 0 0 0.8rem; }
+        table { width: 100%; border-collapse: collapse; font-size: 0.84rem; min-width: 640px; }
+        th { text-align: left; font-weight: 600; color: var(--navy); background: var(--gray-50); padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--gray-200); white-space: nowrap; }
+        td { padding: 0.7rem 0.8rem; border-bottom: 1px solid var(--gray-100); color: var(--gray-600); font-weight: 300; vertical-align: top; line-height: 1.5; }
+        tr:last-child td { border-bottom: none; }
+        td.nec { font-weight: 500; color: var(--gray-800); }
+        .chip { display: inline-block; font-size: 0.72rem; font-weight: 600; padding: 2px 8px; border-radius: 99px; white-space: nowrap; }
+        .chip-alta { background: #FDECEC; color: #9B2C2C; }
+        .chip-media { background: #FEF5E7; color: #8A5A12; }
+        .chip-otra { background: var(--gray-100); color: var(--gray-600); }
+        .nota { font-size: 0.8rem !important; color: var(--gray-400) !important; }
+
+        /* ENTREGABLES */
+        .entregables { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem; margin: 1.5rem 0 0.5rem; }
+        .entregable { background: var(--gray-50); border: 1px solid var(--gray-100); border-radius: 6px; padding: 1.4rem; }
+        .entregable h4 { font-family: var(--font-display); color: var(--navy); font-size: 1rem; margin-bottom: 0.35rem; font-weight: 600; }
+        .entregable p { color: var(--gray-500); font-size: 0.88rem; line-height: 1.7; margin-bottom: 0; }
+
+        /* VINCIT */
+        .vivo { padding: 4rem 2rem; background: var(--white); border-top: 1px solid var(--gray-100); }
+        .vivo-inner { max-width: 720px; margin: 0 auto; }
+        .vivo h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--slate-900); margin-bottom: 1rem; font-weight: 700; }
+        .vivo p { color: var(--gray-600); font-size: 0.95rem; line-height: 1.8; margin-bottom: 1rem; font-weight: 300; }
+        .vivo strong { font-weight: 500; color: var(--gray-800); }
+        .e-point { border-left: 2px solid var(--accent); padding: 0.8rem 0 0.8rem 1.2rem; margin-bottom: 1rem; }
+        .e-point h4 { font-family: var(--font-display); color: var(--navy); font-size: 0.95rem; margin-bottom: 0.2rem; font-weight: 600; }
+        .e-point p { color: var(--gray-500); font-size: 0.88rem; line-height: 1.7; margin-bottom: 0; }
+        .link-vincit { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--gray-200); }
+        .link-vincit:hover { border-bottom-color: var(--navy); }
+
+        /* CTA */
+        .cta-section { background: var(--gray-50); padding: 4rem 2rem; text-align: center; border-top: 1px solid var(--gray-100); }
+        .cta-section h2 { font-family: var(--font-display); font-size: 1.4rem; color: var(--slate-900); margin-bottom: 0.8rem; font-weight: 700; }
+        .cta-section p { color: var(--gray-500); font-size: 0.95rem; margin: 0 auto 1.5rem; font-weight: 300; max-width: 560px; }
+        .btn-primary { background: var(--navy); color: var(--white); padding: 0.85rem 2rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; transition: all 0.3s; display: inline-block; }
+        .btn-primary:hover { background: var(--navy-mid); }
+        .btn-ghost { color: var(--navy); padding: 0.85rem 1.6rem; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 0.92rem; display: inline-block; border: 1.5px solid var(--navy); }
+        .btn-ghost:hover { background: var(--gray-100); }
+
+        .footer { background: var(--slate-900); padding: 24px clamp(24px,5vw,48px); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+        .footer-left { font-size: 12px; color: #919EAB; }
+        .footer-left a { color: #919EAB; text-decoration: none; }
+        .footer-motto { font-size: 12px; color: #637381; font-style: italic; }
+
+        @media (max-width: 960px) {
+            .ejes-grid { grid-template-columns: 1fr; }
+            .entregables { grid-template-columns: 1fr; }
+        }
+        @media (max-width: 640px) {
+            .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--navy); flex-direction: column; padding: 20px 24px; gap: 16px; }
+            .nav-links.open { display: flex; }
+            .nav-toggle { display: block; }
+            .page-hero { padding: 120px 1rem 3.5rem; }
+            .content, .proceso, .vivo, .cta-section, .ejes { padding: 3rem 1rem; }
+        }
+    /* Menú en una línea */
+.nav-links a { white-space: nowrap; }
+@media (max-width: 1180px) and (min-width: 641px) { .nav-links { gap: 14px; } .nav-links a { font-size: 12px; } .nav-links .nav-cta { padding: 8px 14px; } }
+</style>
+<link rel="stylesheet" href="estilo-claro.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="/"><img src="logo.png" alt="Labor HR" class="nav-logo"></a>
+  <button class="nav-toggle" onclick="this.nextElementSibling.classList.toggle('open')" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+  <div class="nav-links">
+    <a href="/#servicios">Soluciones</a>
+    <a href="vincit.html">Vincit</a>
+    <a href="/#mineria">Minería</a>
+    <a href="/#clientes">Clientes</a>
+    <a href="/#director">Dirección</a>
+    <a href="coaching-adc.html">Coaching ADC</a>
+    <a href="conducta-segura.html">Conducta Segura</a>
+    <a href="recursos.html">Recursos</a>
+    <a href="/#contacto" class="nav-cta">Conversemos</a>
+  </div>
+</nav>
+
+<section class="page-hero">
+    <div class="hero-grid"></div>
+    <div class="page-hero-inner">
+        <div class="breadcrumb"><a href="index.html">Labor HR</a> / Detección de necesidades de capacitación</div>
+        <h1>Detección de necesidades de capacitación <em>que separa lo que se resuelve con formación de lo que no</em></h1>
+        <p class="lead">Levantamos las brechas de cada área o faena, dejamos aparte lo que es proceso, herramienta o convivencia, y entregamos un plan anual que RRHH ejecuta y mide en Vincit.</p>
+        <div class="hero-ctas">
+            <a href="https://wa.me/56996747563?text=Hola%2C%20quiero%20una%20propuesta%20de%20DNC" class="btn-primary" target="_blank" rel="noopener">Pedir una propuesta de DNC</a>
+        </div>
+    </div>
+</section>
+
+<section class="content">
+    <div class="content-inner">
+        <h2>Cursos para problemas que no son de capacitación</h2>
+        <p>Lo vemos seguido en terreno: un error que se repite entre turnos se responde con un curso, cuando lo que falta es una reunión de cinco minutos al inicio del turno. Un equipo que no rinde va a un taller de comunicación, cuando el problema es un trato que debería ir por el protocolo de Ley Karin. El curso se hace, las horas se cumplen y el problema sigue ahí.</p>
+        <p>Por eso nuestra DNC no termina en una lista de cursos. <strong>Cada hallazgo se clasifica: lo que se cierra con formación va al plan, lo que es proceso o herramienta va a la gerencia, y lo que es convivencia va por su canal, en reserva.</strong> Lo que llega al plan llega con sus áreas, sus personas y su criticidad.</p>
+    </div>
+</section>
+
+<section class="ejes">
+    <div class="ejes-inner">
+        <h2>Tres destinos para cada hallazgo</h2>
+        <p class="subtitle">Lo que se escucha en el levantamiento no va todo al mismo lugar.</p>
+        <div class="ejes-grid">
+            <div class="eje-card">
+                <h4>Formación</h4>
+                <p>La brecha se cierra aprendiendo. Pasa al plan con las áreas donde aparece, las personas que toca y su criticidad, ligada a los focos de la gerencia.</p>
+            </div>
+            <div class="eje-card">
+                <h4>Proceso o herramienta</h4>
+                <p>La brecha es de cómo está organizado el trabajo. Se informa a la gerencia como mejora, sin gastar horas de capacitación en ella.</p>
+            </div>
+            <div class="eje-card">
+                <h4>Alerta</h4>
+                <p>Retención, convivencia o Ley Karin. Se registra en reserva, solo para RRHH, con el canal recomendado para resolverla.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="proceso alt">
+    <div class="proceso-inner">
+        <h2>Cómo hacemos la DNC</h2>
+        <p class="intro">Combinamos la mirada de la gerencia, la de las jefaturas y los datos de la empresa. Seis pasos, de la estrategia al plan.</p>
+        <div class="paso">
+            <div class="paso-num">1</div>
+            <div>
+                <h4>Focos de la gerencia</h4>
+                <p>Partimos por lo que la empresa quiere lograr este año. Cada necesidad que aparezca después se conecta con uno de esos focos, para que la formación responda a la estrategia y no a la moda.</p>
+            </div>
+        </div>
+        <div class="paso">
+            <div class="paso-num">2</div>
+            <div>
+                <h4>Levantamiento por área o unidad</h4>
+                <p>Entrevistamos a las jefaturas de cada área, planta o faena, con foco en incidentes críticos: qué salió mal, qué cuesta, qué cambió en la operación. Lo complementamos con las descripciones de cargo, el modelo de competencias y los datos de gestión que la empresa tenga.</p>
+            </div>
+        </div>
+        <div class="paso">
+            <div class="paso-num">3</div>
+            <div>
+                <h4>Catálogo de necesidades</h4>
+                <p>Cada necesidad queda una sola vez, con las áreas donde aparece, el grupo que toca y cuántas personas son. Así no se repite el mismo curso con tres nombres distintos ni se cuenta dos veces a la misma persona.</p>
+            </div>
+        </div>
+        <div class="paso">
+            <div class="paso-num">4</div>
+            <div>
+                <h4>Lo que no es capacitación</h4>
+                <p>Las situaciones de retención, convivencia o Ley Karin que surgen en las entrevistas se registran aparte, en reserva, con el canal recomendado. No se disfrazan de curso.</p>
+            </div>
+        </div>
+        <div class="paso">
+            <div class="paso-num">5</div>
+            <div>
+                <h4>Ejes y criticidad</h4>
+                <p>Agrupamos las necesidades en ejes de formación y les damos criticidad según cuántas áreas toca, el impacto en el negocio y si involucra roles clave. Cada criticidad lleva su motivo, para defenderla ante la gerencia.</p>
+            </div>
+        </div>
+        <div class="paso">
+            <div class="paso-num">6</div>
+            <div>
+                <h4>Plan anual y presentación</h4>
+                <p>Cada necesidad pasa a ser una acción del plan, con fechas, horas, modalidad y presupuesto, y con las personas ya inscritas. Lo presentamos a la gerencia para su aprobación.</p>
+            </div>
+        </div>
+        <div class="sence"><strong>Financiamiento SENCE.</strong> Las acciones del plan pueden financiarse con la franquicia tributaria SENCE, a través de un OTEC asociado.</div>
+    </div>
+</section>
+
+<section class="content">
+    <div class="content-inner">
+        <h2>Un ejemplo: la planta que creció en temporada</h2>
+        <div class="caso"><strong>Caso ilustrativo.</strong> Una planta de alimentos aumenta su producción por la temporada de exportación y abre una línea de envasado nueva. Los supervisores de línea son recién ascendidos y aparecen errores de inocuidad en los cambios de turno.</div>
+        <p>Así se ve una parte del catálogo que sale de la DNC:</p>
+        <div class="tabla-wrap">
+            <table>
+                <thead>
+                    <tr><th>Necesidad</th><th>A quiénes</th><th>Alcance</th><th>Criticidad</th><th>Qué se hace</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td class="nec">Liderazgo y retroalimentación para supervisores</td><td>Supervisores de línea y jefes de bodega · 14 personas</td><td>Focalizada en jefaturas, en dos áreas</td><td><span class="chip chip-alta">Alta</span></td><td>Taller práctico antes de la temporada y coaching para los casos más críticos</td></tr>
+                    <tr><td class="nec">Buenas prácticas de manufactura e inocuidad</td><td>Producción y Calidad · 125 personas</td><td>Focalizada, dos áreas</td><td><span class="chip chip-alta">Alta</span></td><td>Curso interno por turno, fuera del peak de producción</td></tr>
+                    <tr><td class="nec">Operación de la línea de envasado nueva</td><td>Operadores de envasado · 24 personas</td><td>Focalizada, una planta</td><td><span class="chip chip-media">Media</span></td><td>Entrenamiento en el puesto con el proveedor del equipo</td></tr>
+                    <tr><td class="nec">Información entre turnos</td><td>Todas las líneas</td><td>No es capacitación</td><td><span class="chip chip-otra">Proceso</span></td><td>Reunión de inicio de turno con formato común. Se informa a la gerencia como mejora de proceso</td></tr>
+                    <tr><td class="nec">Relatos de malos tratos en un turno</td><td>Un turno</td><td>No es capacitación</td><td><span class="chip chip-otra">Alerta</span></td><td>Se canaliza en reserva por el protocolo de Ley Karin de la empresa</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="nota">Ejemplo ficticio y simplificado, con fines ilustrativos.</p>
+        <p>Las dos últimas filas son tan importantes como las primeras: <strong>evitan gastar en cursos para problemas que se resuelven de otra forma.</strong></p>
+
+        <h2>Lo que recibe tu empresa</h2>
+        <div class="entregables">
+            <div class="entregable">
+                <h4>Catálogo de necesidades</h4>
+                <p>En Excel con filtros: cada necesidad con su alcance, áreas, personas, criticidad y la acción sugerida.</p>
+            </div>
+            <div class="entregable">
+                <h4>Malla de formación por eje</h4>
+                <p>Las acciones agrupadas por eje y conectadas con los focos de la gerencia y las competencias de cada cargo.</p>
+            </div>
+            <div class="entregable">
+                <h4>Plan anual priorizado</h4>
+                <p>Con fechas, horas, modalidad, presupuesto estimado y las personas inscritas en cada acción.</p>
+            </div>
+            <div class="entregable">
+                <h4>Presentación a la gerencia</h4>
+                <p>Los hallazgos, lo que no es capacitación y el plan propuesto, listos para su aprobación.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="vivo">
+    <div class="vivo-inner">
+        <h2>Y el plan no queda en un PDF</h2>
+        <p>La DNC se hace dentro de <a href="vincit.html" class="link-vincit">Vincit</a>, nuestra plataforma de desarrollo organizacional. Lo que entregamos no se archiva: <strong>queda vivo para que RRHH lo ejecute y lo mida durante el año.</strong></p>
+        <div class="e-point">
+            <h4>Avance del plan</h4>
+            <p>Cada acción con su estado, sus fechas y su presupuesto real. Se ve qué va atrasado y quiénes ya completaron su formación.</p>
+        </div>
+        <div class="e-point">
+            <h4>Medición de lo que cambió</h4>
+            <p>Asistencia, encuesta de satisfacción, compromisos y el nivel de competencia antes y después de cada instancia.</p>
+        </div>
+        <div class="e-point">
+            <h4>La DNC del año siguiente parte con datos</h4>
+            <p>El clima laboral y las descripciones de cargo actualizadas llegan como sugerencias a la próxima DNC. No se parte de cero.</p>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <h2>¿Estás armando el plan de capacitación 2027?</h2>
+    <p>Conversemos sobre el tamaño de tu empresa, cuántas áreas o faenas hay que levantar y para cuándo necesitas el plan aprobado.</p>
+    <a href="https://wa.me/56996747563?text=Hola%2C%20quiero%20una%20propuesta%20de%20DNC" class="btn-primary" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-left">&copy; 2026 <a href="/">Labor HR</a> Gestión de Talento. Santiago, Chile.</div>
+  <div class="footer-motto">Labor Omnia Vincit</div>
+</footer>
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b7498a34d8f34fffbbb4c86181ea65d8"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
